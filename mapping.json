@@ -1,0 +1,243 @@
+[
+    {
+        "pet_id": "9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d",
+        "pet_name": "Bella",
+        "pet_owner": "Sarah Jenkins",
+        "pet_breed": "Golden Retriever",
+        "pet_sex": "female",
+        "pet_age": 4,
+        "pet_health": "Generally healthy. Had a mild ear infection last year, fully recovered. Up to date on all vaccinations.",
+        "pet_activity": "active",
+        "pet_size": "large",
+        "recommended_products": [
+            {
+                "ID": "d5e6f7a2-b3c4-4d5e-1f2a-3b4c5d6e7f8a",
+                "product_name": "Cooling Gel Mat",
+                "product_desc": "Pressure-activated gel pet mat that provides a cooling sensation without refrigeration.",
+                "flag_animal": "dog",
+                "flag_size": "large",
+                "usage_desc": "Place on the floor during warm weather; the dog lies on it to reduce their body temperature.",
+                "trend_score": 93,
+                "keep": true,
+                "rationale": "Bella is an active, large Golden Retriever, making her susceptible to overheating. This cooling mat would be beneficial for her, especially during warm weather, to help regulate her body temperature."
+            },
+            {
+                "ID": "e5f6a1b2-c3d4-4e5f-2a3b-4c5d6e7f8a9b",
+                "product_name": "Snuffle Mat",
+                "product_desc": "Fabric mat with deep fleece strips designed to mimic foraging in grass.",
+                "flag_animal": "dog",
+                "flag_size": "large",
+                "usage_desc": "Hide dry treats deep within the fabric strips and let the dog sniff them out.",
+                "trend_score": 91,
+                "keep": true,
+                "rationale": "Snuffle mats provide excellent mental enrichment and satisfy a dog's natural foraging instincts, which is ideal for an active and intelligent Golden Retriever like Bella."
+            },
+            {
+                "ID": "a2b3c4d5-e6f7-4a2b-8c9d-0e1f2a3b4c5d",
+                "product_name": "Rope Tug Toy",
+                "product_desc": "Tightly woven cotton rope toy with sturdy knots on both ends.",
+                "flag_animal": "dog",
+                "flag_size": "large",
+                "usage_desc": "Hold one end firmly and encourage the dog to grab the other end for a game of tug-of-war.",
+                "trend_score": 77,
+                "keep": true,
+                "rationale": "Bella is an active, large Golden Retriever who would enjoy an interactive tug toy. The description suggests it's sturdy enough for her size and breed."
+            }
+        ]
+    },
+    {
+        "pet_id": "1b9d6bcd-bbfd-4b2d-9b5d-ab8dfbbd4bed",
+        "pet_name": "Max",
+        "pet_owner": "David Chen",
+        "pet_breed": "Siamese Cat",
+        "pet_sex": "male",
+        "pet_age": 7,
+        "pet_health": "Diagnosed with early-stage hyperthyroidism, currently managed well with daily medication. Good dental health after a recent cleaning.",
+        "pet_activity": "chill",
+        "pet_size": "small",
+        "recommended_products": [
+            {
+                "ID": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+                "product_name": "Feather Wand Teaser",
+                "product_desc": "Interactive wand with natural feathers to stimulate hunting instincts.",
+                "flag_animal": "cat",
+                "flag_size": "small",
+                "usage_desc": "Wave the wand in the air or drag it steadily along the floor for the cat to chase and pounce.",
+                "trend_score": 92,
+                "keep": true,
+                "rationale": "This interactive toy is suitable for a cat and can provide gentle stimulation for Max, aligning with his \"chill\" activity level without being overly strenuous. It will not interfere with his managed hyperthyroidism."
+            },
+            {
+                "ID": "c4d5e6f7-a2b3-4c4d-0e1f-2a3b4c5d6e7f",
+                "product_name": "Automatic Laser Pointer",
+                "product_desc": "Battery-operated device that projects unpredictable laser patterns on the floor.",
+                "flag_animal": "cat",
+                "flag_size": "small",
+                "usage_desc": "Turn on the device and let it run automatically while the cat chases the moving red dot.",
+                "trend_score": 84,
+                "keep": false,
+                "rationale": "While laser pointers can provide mental stimulation, automatic ones lack the interactive element of owner-led play and can lead to frustration for cats like Max who can never 'catch' their 'prey'. For a 'chill' cat, this might not be an engaging or satisfying toy, and it's generally recommended to follow laser play with a tangible toy to prevent frustration."
+            },
+            {
+                "ID": "a3b4c5d6-e7f8-4a3b-8c9d-0e1f2a3b4c5d",
+                "product_name": "Soft Bristle Grooming Glove",
+                "product_desc": "Wearable silicone glove with soft nodules for gentle deshedding and massage.",
+                "flag_animal": "cat",
+                "flag_size": "small",
+                "usage_desc": "Put the glove on and stroke the cat gently to remove loose fur while mimicking the feel of petting.",
+                "trend_score": 79,
+                "keep": true,
+                "rationale": "The soft bristled grooming glove is suitable for a chill Siamese cat like Max, providing gentle deshedding and a soothing massage without being too stimulating for his age or managed hyperthyroidism. Siamese cats shed and would benefit from this type of grooming."
+            }
+        ]
+    },
+    {
+        "pet_id": "6c84fb90-12c4-11e1-840d-7b25c5ee775a",
+        "pet_name": "Luna",
+        "pet_owner": "Emily Rodriguez",
+        "pet_breed": "French Bulldog",
+        "pet_sex": "female",
+        "pet_age": 2,
+        "pet_health": "Healthy and active. Has sensitive skin and requires a hypoallergenic diet to prevent rashes.",
+        "pet_activity": "hyper-active",
+        "pet_size": "small",
+        "recommended_products": [
+            {
+                "ID": "c5d6e7f8-a3b4-4c5d-0e1f-2a3b4c5d6e7f",
+                "product_name": "Calming Donut Bed",
+                "product_desc": "Round, ultra-plush bed with raised rims designed to ease pet anxiety.",
+                "flag_animal": "dog",
+                "flag_size": "small",
+                "usage_desc": "Place in a quiet corner; the dog can curl up inside and feel secure against the raised edges.",
+                "trend_score": 97,
+                "keep": true,
+                "rationale": "Luna is hyper-active, and this bed is designed to provide comfort and ease anxiety, which could help her relax and feel secure."
+            },
+            {
+                "ID": "c9b9b3e1-38e2-45e6-923f-561239ab7c82",
+                "product_name": "Rubber Chew Bone",
+                "product_desc": "Durable rubber bone designed to satisfy chewing needs and clean teeth.",
+                "flag_animal": "dog",
+                "flag_size": "small",
+                "usage_desc": "Offer to the dog for independent chewing or use in light games of fetch.",
+                "trend_score": 85,
+                "keep": true,
+                "rationale": "The durable rubber chew bone is a good fit for Luna's hyper-active nature and strong chewing needs, helping to satisfy her energy and clean her teeth. Her sensitive skin and dietary requirements are not relevant for a non-food item."
+            },
+            {
+                "ID": "d4e5f6a1-b2c3-4d4e-1f2a-3b4c5d6e7f8a",
+                "product_name": "Light-up Bouncy Ball",
+                "product_desc": "Textured rubber ball that flashes colorful lights upon impact.",
+                "flag_animal": "dog",
+                "flag_size": "small",
+                "usage_desc": "Bounce the ball on hard surfaces during evening play to trigger the lights and encourage chasing.",
+                "trend_score": 75,
+                "keep": true,
+                "rationale": "The light-up bouncy ball is a great fit for Luna's hyper-active nature and small size, encouraging play and chasing. Her sensitive skin and hypoallergenic diet are primarily related to internal dietary triggers, not external toys."
+            }
+        ]
+    },
+    {
+        "pet_id": "110e8400-e29b-11d4-a716-446655440000",
+        "pet_name": "Charlie",
+        "pet_owner": "Michael Thompson",
+        "pet_breed": "Beagle",
+        "pet_sex": "male",
+        "pet_age": 10,
+        "pet_health": "Senior pet. Mild arthritis in the hind legs, responsive to joint supplements. Slight cloudy vision due to normal aging.",
+        "pet_activity": "chill",
+        "pet_size": "med",
+        "recommended_products": [
+            {
+                "ID": "d1e2f3a4-b5c6-47d8-e9f0-1a2b3c4d5e6f",
+                "product_name": "Squeaky Plush Squirrel",
+                "product_desc": "Soft plush toy with built-in squeakers to entice playtime.",
+                "flag_animal": "dog",
+                "flag_size": "med",
+                "usage_desc": "Squeeze the toy to make a sound, then toss it for the dog to retrieve.",
+                "trend_score": 88,
+                "keep": false,
+                "rationale": "Charlie is a senior dog with mild arthritis and a 'chill' activity level. A toy requiring active retrieval and tossing may be too strenuous for his hind legs, despite the appealing squeaker."
+            },
+            {
+                "ID": "b2c3d4e5-f6a1-4b2c-9d0e-1f2a3b4c5d6e",
+                "product_name": "Interactive Puzzle Feeder",
+                "product_desc": "Board game with sliding compartments that hide dry food or treats.",
+                "flag_animal": "dog",
+                "flag_size": "med",
+                "usage_desc": "Fill with kibble and let the dog use their nose and paws to slide the covers and find food.",
+                "trend_score": 82,
+                "keep": true,
+                "rationale": "This puzzle feeder offers excellent mental stimulation, which is beneficial for a senior dog like Charlie. While it requires paw use, his mild arthritis is in the hind legs, suggesting front paw movements for sliding compartments should be manageable, especially as he's on joint supplements. His cloudy vision won't significantly hinder the nose-based activity."
+            },
+            {
+                "ID": "e6f7a2b3-c4d5-4e6f-2a3b-4c5d6e7f8a9b",
+                "product_name": "Treat-dispensing Wobble Toy",
+                "product_desc": "Weighted puzzle toy that dispenses food sporadically when batted around.",
+                "flag_animal": "dog",
+                "flag_size": "med",
+                "usage_desc": "Fill with kibble; the dog must nudge and paw at the toy to make it tip and release the food.",
+                "trend_score": 81,
+                "keep": false,
+                "rationale": "This toy requires batting and pawing, which might be too physically demanding for a senior dog with mild arthritis in his hind legs. It could cause discomfort or exacerbate his condition."
+            },
+            {
+                "ID": "b4c5d6e7-f8a3-4b4c-9d0e-1f2a3b4c5d6e",
+                "product_name": "Floating Water Toy",
+                "product_desc": "High-visibility foam toy that floats on top of the water.",
+                "flag_animal": "dog",
+                "flag_size": "med",
+                "usage_desc": "Throw into a pool or lake during outdoor play so the dog can swim out and retrieve it.",
+                "trend_score": 68,
+                "keep": false,
+                "rationale": "Charlie is a senior dog with mild arthritis and cloudy vision. A toy requiring swimming and retrieving might be too strenuous for his joints and challenging given his vision, especially since his activity level is described as 'chill'."
+            }
+        ]
+    },
+    {
+        "pet_id": "00112233-4455-6677-8899-aabbccddeeff",
+        "pet_name": "Chloe",
+        "pet_owner": "Jessica Alba",
+        "pet_breed": "Maine Coon Cat",
+        "pet_sex": "female",
+        "pet_age": 5,
+        "pet_health": "Perfectly healthy. Routine check-ups show no issues. Very active and maintains a good weight.",
+        "pet_activity": "active",
+        "pet_size": "large",
+        "recommended_products": [
+            {
+                "ID": "f7a2b3c4-d5e6-4f7a-3b4c-5d6e7f8a9b0c",
+                "product_name": "Multi-level Cat Tree",
+                "product_desc": "Tall climbing structure with sisal-wrapped posts, platforms, and a hiding condo.",
+                "flag_animal": "cat",
+                "flag_size": "large",
+                "usage_desc": "Place in a living area so the cat can climb, scratch the posts, and sleep on the elevated perches.",
+                "trend_score": 99,
+                "keep": true,
+                "rationale": "This multi-level cat tree provides excellent enrichment for an active, large Maine Coon like Chloe, offering climbing, scratching, and elevated resting spots essential for her well-being."
+            },
+            {
+                "ID": "b3c4d5e6-f7a2-4b3c-9d0e-1f2a3b4c5d6e",
+                "product_name": "Window Hammock",
+                "product_desc": "Fabric seat that attaches to glass windows using heavy-duty suction cups.",
+                "flag_animal": "cat",
+                "flag_size": "large",
+                "usage_desc": "Mount on a sunny window so the cat can jump up and lounge while watching outside.",
+                "trend_score": 96,
+                "keep": true,
+                "rationale": "Chloe is an active, healthy, and large Maine Coon. A window hammock with heavy-duty suction cups would provide a stimulating spot for her to lounge and watch outside, suitable for her activity level and size."
+            },
+            {
+                "ID": "a1b2c3d4-e5f6-4a1b-8c9d-0e1f2a3b4c5d",
+                "product_name": "Cardboard Scratcher Lounge",
+                "product_desc": "Curved corrugated cardboard surface for scratching and resting.",
+                "flag_animal": "cat",
+                "flag_size": "large",
+                "usage_desc": "Place in the cat's favorite resting area; the cat will scratch the surface to shed dead claw layers.",
+                "trend_score": 95,
+                "keep": true,
+                "rationale": "Cardboard scratchers are excellent for cats to maintain claw health, and an active Maine Coon like Chloe will benefit from a dedicated scratching surface. The lounge aspect also provides a comfortable resting spot."
+            }
+        ]
+    }
+]

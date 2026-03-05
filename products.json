@@ -1,0 +1,182 @@
+[
+    {
+        "ID": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+        "product_name": "Feather Wand Teaser",
+        "product_desc": "Interactive wand with natural feathers to stimulate hunting instincts.",
+        "flag_animal": "cat",
+        "flag_size": "small",
+        "usage_desc": "Wave the wand in the air or drag it steadily along the floor for the cat to chase and pounce.",
+        "trend_score": 92
+    },
+    {
+        "ID": "c9b9b3e1-38e2-45e6-923f-561239ab7c82",
+        "product_name": "Rubber Chew Bone",
+        "product_desc": "Durable rubber bone designed to satisfy chewing needs and clean teeth.",
+        "flag_animal": "dog",
+        "flag_size": "small",
+        "usage_desc": "Offer to the dog for independent chewing or use in light games of fetch.",
+        "trend_score": 85
+    },
+    {
+        "ID": "8f3b2a5c-7d1e-429a-b8c7-9e5f1d4a6b2c",
+        "product_name": "Crinkle Tunnel",
+        "product_desc": "Collapsible tunnel with a crinkly interior for hiding and playing.",
+        "flag_animal": "cat",
+        "flag_size": "med",
+        "usage_desc": "Leave expanded on the floor; the cat will run through or hide inside to ambush toys.",
+        "trend_score": 78
+    },
+    {
+        "ID": "d1e2f3a4-b5c6-47d8-e9f0-1a2b3c4d5e6f",
+        "product_name": "Squeaky Plush Squirrel",
+        "product_desc": "Soft plush toy with built-in squeakers to entice playtime.",
+        "flag_animal": "dog",
+        "flag_size": "med",
+        "usage_desc": "Squeeze the toy to make a sound, then toss it for the dog to retrieve.",
+        "trend_score": 88
+    },
+    {
+        "ID": "a1b2c3d4-e5f6-4a1b-8c9d-0e1f2a3b4c5d",
+        "product_name": "Cardboard Scratcher Lounge",
+        "product_desc": "Curved corrugated cardboard surface for scratching and resting.",
+        "flag_animal": "cat",
+        "flag_size": "large",
+        "usage_desc": "Place in the cat's favorite resting area; the cat will scratch the surface to shed dead claw layers.",
+        "trend_score": 95
+    },
+    {
+        "ID": "b2c3d4e5-f6a1-4b2c-9d0e-1f2a3b4c5d6e",
+        "product_name": "Interactive Puzzle Feeder",
+        "product_desc": "Board game with sliding compartments that hide dry food or treats.",
+        "flag_animal": "dog",
+        "flag_size": "med",
+        "usage_desc": "Fill with kibble and let the dog use their nose and paws to slide the covers and find food.",
+        "trend_score": 82
+    },
+    {
+        "ID": "c3d4e5f6-a1b2-4c3d-0e1f-2a3b4c5d6e7f",
+        "product_name": "Self-Grooming Wall Arch",
+        "product_desc": "Bristle arch that mounts to the wall for independent rubbing and grooming.",
+        "flag_animal": "cat",
+        "flag_size": "med",
+        "usage_desc": "Attach to a corner or flat wall; the cat rubs its face and body against it to remove loose hair.",
+        "trend_score": 64
+    },
+    {
+        "ID": "d4e5f6a1-b2c3-4d4e-1f2a-3b4c5d6e7f8a",
+        "product_name": "Light-up Bouncy Ball",
+        "product_desc": "Textured rubber ball that flashes colorful lights upon impact.",
+        "flag_animal": "dog",
+        "flag_size": "small",
+        "usage_desc": "Bounce the ball on hard surfaces during evening play to trigger the lights and encourage chasing.",
+        "trend_score": 75
+    },
+    {
+        "ID": "e5f6a1b2-c3d4-4e5f-2a3b-4c5d6e7f8a9b",
+        "product_name": "Snuffle Mat",
+        "product_desc": "Fabric mat with deep fleece strips designed to mimic foraging in grass.",
+        "flag_animal": "dog",
+        "flag_size": "large",
+        "usage_desc": "Hide dry treats deep within the fabric strips and let the dog sniff them out.",
+        "trend_score": 91
+    },
+    {
+        "ID": "f6a1b2c3-d4e5-4f6a-3b4c-5d6e7f8a9b0c",
+        "product_name": "Catnip Kicker Toy",
+        "product_desc": "Long, elongated soft toy stuffed with premium dried catnip.",
+        "flag_animal": "cat",
+        "flag_size": "med",
+        "usage_desc": "Hand it to the cat; they will grab it with their front paws and kick it repeatedly with their hind legs.",
+        "trend_score": 89
+    },
+    {
+        "ID": "a2b3c4d5-e6f7-4a2b-8c9d-0e1f2a3b4c5d",
+        "product_name": "Rope Tug Toy",
+        "product_desc": "Tightly woven cotton rope toy with sturdy knots on both ends.",
+        "flag_animal": "dog",
+        "flag_size": "large",
+        "usage_desc": "Hold one end firmly and encourage the dog to grab the other end for a game of tug-of-war.",
+        "trend_score": 77
+    },
+    {
+        "ID": "b3c4d5e6-f7a2-4b3c-9d0e-1f2a3b4c5d6e",
+        "product_name": "Window Hammock",
+        "product_desc": "Fabric seat that attaches to glass windows using heavy-duty suction cups.",
+        "flag_animal": "cat",
+        "flag_size": "large",
+        "usage_desc": "Mount on a sunny window so the cat can jump up and lounge while watching outside.",
+        "trend_score": 96
+    },
+    {
+        "ID": "c4d5e6f7-a2b3-4c4d-0e1f-2a3b4c5d6e7f",
+        "product_name": "Automatic Laser Pointer",
+        "product_desc": "Battery-operated device that projects unpredictable laser patterns on the floor.",
+        "flag_animal": "cat",
+        "flag_size": "small",
+        "usage_desc": "Turn on the device and let it run automatically while the cat chases the moving red dot.",
+        "trend_score": 84
+    },
+    {
+        "ID": "d5e6f7a2-b3c4-4d5e-1f2a-3b4c5d6e7f8a",
+        "product_name": "Cooling Gel Mat",
+        "product_desc": "Pressure-activated gel pet mat that provides a cooling sensation without refrigeration.",
+        "flag_animal": "dog",
+        "flag_size": "large",
+        "usage_desc": "Place on the floor during warm weather; the dog lies on it to reduce their body temperature.",
+        "trend_score": 93
+    },
+    {
+        "ID": "e6f7a2b3-c4d5-4e6f-2a3b-4c5d6e7f8a9b",
+        "product_name": "Treat-dispensing Wobble Toy",
+        "product_desc": "Weighted puzzle toy that dispenses food sporadically when batted around.",
+        "flag_animal": "dog",
+        "flag_size": "med",
+        "usage_desc": "Fill with kibble; the dog must nudge and paw at the toy to make it tip and release the food.",
+        "trend_score": 81
+    },
+    {
+        "ID": "f7a2b3c4-d5e6-4f7a-3b4c-5d6e7f8a9b0c",
+        "product_name": "Multi-level Cat Tree",
+        "product_desc": "Tall climbing structure with sisal-wrapped posts, platforms, and a hiding condo.",
+        "flag_animal": "cat",
+        "flag_size": "large",
+        "usage_desc": "Place in a living area so the cat can climb, scratch the posts, and sleep on the elevated perches.",
+        "trend_score": 99
+    },
+    {
+        "ID": "a3b4c5d6-e7f8-4a3b-8c9d-0e1f2a3b4c5d",
+        "product_name": "Soft Bristle Grooming Glove",
+        "product_desc": "Wearable silicone glove with soft nodules for gentle deshedding and massage.",
+        "flag_animal": "cat",
+        "flag_size": "small",
+        "usage_desc": "Put the glove on and stroke the cat gently to remove loose fur while mimicking the feel of petting.",
+        "trend_score": 79
+    },
+    {
+        "ID": "b4c5d6e7-f8a3-4b4c-9d0e-1f2a3b4c5d6e",
+        "product_name": "Floating Water Toy",
+        "product_desc": "High-visibility foam toy that floats on top of the water.",
+        "flag_animal": "dog",
+        "flag_size": "med",
+        "usage_desc": "Throw into a pool or lake during outdoor play so the dog can swim out and retrieve it.",
+        "trend_score": 68
+    },
+    {
+        "ID": "c5d6e7f8-a3b4-4c5d-0e1f-2a3b4c5d6e7f",
+        "product_name": "Calming Donut Bed",
+        "product_desc": "Round, ultra-plush bed with raised rims designed to ease pet anxiety.",
+        "flag_animal": "dog",
+        "flag_size": "small",
+        "usage_desc": "Place in a quiet corner; the dog can curl up inside and feel secure against the raised edges.",
+        "trend_score": 97
+    },
+    {
+        "ID": "d6e7f8a3-b4c5-4d6e-1f2a-3b4c5d6e7f8a",
+        "product_name": "Ceramic Water Fountain",
+        "product_desc": "Quiet electric fountain that provides a continuous stream of filtered water.",
+        "flag_animal": "cat",
+        "flag_size": "med",
+        "usage_desc": "Plug the fountain in and keep it filled so the cat is encouraged to drink from the moving water source.",
+        "trend_score": 87
+    }
+]

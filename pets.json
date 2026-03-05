@@ -1,0 +1,57 @@
+[
+    {
+        "pet_id": "9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d",
+        "pet_name": "Bella",
+        "pet_owner": "Sarah Jenkins",
+        "pet_breed": "Golden Retriever",
+        "pet_sex": "female",
+        "pet_age": 4,
+        "pet_health": "Generally healthy. Had a mild ear infection last year, fully recovered. Up to date on all vaccinations.",
+        "pet_activity": "active",
+        "pet_size": "large"
+    },
+    {
+        "pet_id": "1b9d6bcd-bbfd-4b2d-9b5d-ab8dfbbd4bed",
+        "pet_name": "Max",
+        "pet_owner": "David Chen",
+        "pet_breed": "Siamese Cat",
+        "pet_sex": "male",
+        "pet_age": 7,
+        "pet_health": "Diagnosed with early-stage hyperthyroidism, currently managed well with daily medication. Good dental health after a recent cleaning.",
+        "pet_activity": "chill",
+        "pet_size": "small"
+    },
+    {
+        "pet_id": "6c84fb90-12c4-11e1-840d-7b25c5ee775a",
+        "pet_name": "Luna",
+        "pet_owner": "Emily Rodriguez",
+        "pet_breed": "French Bulldog",
+        "pet_sex": "female",
+        "pet_age": 2,
+        "pet_health": "Healthy and active. Has sensitive skin and requires a hypoallergenic diet to prevent rashes.",
+        "pet_activity": "hyper-active",
+        "pet_size": "small"
+    },
+    {
+        "pet_id": "110e8400-e29b-11d4-a716-446655440000",
+        "pet_name": "Charlie",
+        "pet_owner": "Michael Thompson",
+        "pet_breed": "Beagle",
+        "pet_sex": "male",
+        "pet_age": 10,
+        "pet_health": "Senior pet. Mild arthritis in the hind legs, responsive to joint supplements. Slight cloudy vision due to normal aging.",
+        "pet_activity": "chill",
+        "pet_size": "med"
+    },
+    {
+        "pet_id": "00112233-4455-6677-8899-aabbccddeeff",
+        "pet_name": "Chloe",
+        "pet_owner": "Jessica Alba",
+        "pet_breed": "Maine Coon Cat",
+        "pet_sex": "female",
+        "pet_age": 5,
+        "pet_health": "Perfectly healthy. Routine check-ups show no issues. Very active and maintains a good weight.",
+        "pet_activity": "active",
+        "pet_size": "large"
+    }
+]
