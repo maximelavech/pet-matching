@@ -18,7 +18,7 @@ Contains detailed information about each pet, including:
 A comprehensive catalog of pet products, featuring:
 - **Product Details:** Name, description, and usage instructions.
 - **Suitability Flags:** Target animal type (e.g., cat, dog) and appropriate size.
-- **Market Data:** A dynamic `trend_score` indicating the product's current popularity and performance.
+- **Market Data:** A dynamic `trend_score` indicating the product's current popularity and performance. [e.g., Mentionlytics API could be used to create a trend score]
 
 ---
 
